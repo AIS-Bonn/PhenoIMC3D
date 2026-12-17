@@ -3,7 +3,11 @@
 [Andre Rochow\*](https://github.com/andrerochow), [Jonas Marcic\*](https://github.com/jonasmrc), [Svetlana Seliunina](https://github.com/SvetlanaSeliunina), and [Sven Behnke](https://www.ais.uni-bonn.de/behnke/)  
 \* equal contribution
 
-#### [[Paper](https://ieeexplore.ieee.org/abstract/document/11447388)] | [[arXiv](https://arxiv.org/abs/2510.15491)] | [[Dataset](https://dataverse.harvard.edu/previewurl.xhtml?token=732e2bf6-8d61-4463-b48c-bb86a074adce)]
+#### [[Paper (IEEE)](https://ieeexplore.ieee.org/abstract/document/11447388)] | [[PDF](https://www.researchgate.net/profile/Sven-Behnke-2/publication/402848713_Iterative_Motion_Compensation_for_Canonical_3D_Reconstruction_From_UAV_Plant_Images_Captured_in_Windy_Conditions/links/6a7caff041047e4a903e4db0/Iterative-Motion-Compensation-for-Canonical-3D-Reconstruction-From-UAV-Plant-Images-Captured-in-Windy-Conditions.pdf)] | [[Dataset](https://phenoroam.phenorob.de/geonetwork/srv/eng/catalog.search#/metadata/f203131d-b31f-4b1d-8347-716cae1bb252)]
+
+## News
+
+**December 2026** — Dataset is now publicly available on [PhenoRoam](https://phenoroam.phenorob.de/geonetwork/srv/eng/catalog.search#/metadata/f203131d-b31f-4b1d-8347-716cae1bb252).
 
 ---
 
